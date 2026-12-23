@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./night-city.gif" width="100%" alt="Night City em estilo cyberpunk">
+<img src="./polsia.jpg" width="100%" alt="Cena da animação Polsia">
 
 # Olá! Eu sou o Kaisson 👋
 
