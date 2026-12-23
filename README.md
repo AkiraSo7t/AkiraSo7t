@@ -53,7 +53,7 @@ Sou desenvolvedor de sistemas júnior, formado em Desenvolvimento de Sistemas. T
 
 <div align="center">
 
-<img src="./mario.svg" width="100%" alt="Mario entre moedas, blocos e canos verdes no Reino dos Cogumelos">
+<img src="./fase.svg" width="100%" alt="Robô correndo, quebrando blocos e coletando moedas em duas fases animadas">
 
 <img src="https://komarev.com/ghpvc/?username=AkiraSo7t&style=flat-square&color=007ACC" alt="Visualizações do perfil">
 
