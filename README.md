@@ -19,7 +19,7 @@
 
 <h2 align="center">🚀 Sobre mim</h2>
 
-<img align="right" src="https://raw.githubusercontent.com/midnightshady/midnightshady/main/assets/astro-removebg-preview.png" width="220" alt="Astronauta">
+<img align="right" src="./link.gif" width="220" alt="Link com espada e escudo">
 
 Sou desenvolvedor de sistemas júnior, formado em Desenvolvimento de Sistemas. Tenho interesse em desenvolvimento web, bancos de dados e na criação de soluções digitais para necessidades reais.
 
