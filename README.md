@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/midnightshady/midnightshady/main/assets/ascihand-removebg-preview.png" width="100%" alt="Arte ASCII">
+<img src="./night-city.gif" width="100%" alt="Night City em estilo cyberpunk">
 
 # Olá! Eu sou o Kaisson 👋
 
