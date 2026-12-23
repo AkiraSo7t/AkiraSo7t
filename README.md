@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./polsia.jpg" width="100%" alt="Cena da animação Polsia">
+<img src="./polsia.gif" width="100%" alt="Mãos em ASCII se aproximando com pulsos de luz azul">
 
 # Olá! Eu sou o Kaisson 👋
 
