@@ -1,16 +1,21 @@
-## Hi there 👋
+# Olá! Eu sou o Kaisson 👋
 
-<!--
-**AkiraSo7t/AkiraSo7t** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou desenvolvedor de sistemas júnior e gosto de criar sites, aplicações e ferramentas que ajudam a resolver problemas reais.
 
-Here are some ideas to get you started:
+## Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- JavaScript, HTML e CSS
+- SQL e MongoDB
+- Node.js e Express
+- Git e GitHub
+
+## Projetos em destaque
+
+- **Entre Linhas** — plataforma de gestão de bibliotecas com catálogo público, área do leitor e recursos para organizar acervos, empréstimos e reservas. Desenvolvida com HTML, CSS e JavaScript no front-end e Node.js, Express e MongoDB no back-end.
+- **ClearCore** — skill em português para o Codex que orienta a reorganização gradual de aplicações web, ajudando a separar interface, regras de negócio e persistência e a verificar cada alteração.
+- **Barbearia High Tick** — projeto desenvolvido com minha equipe de TCC para um cliente real, com uma solução digital voltada à apresentação e aos serviços da barbearia.
+
+## Contato
+
+- LinkedIn: [Kaisson Lopes](https://www.linkedin.com/in/kaisson-soft-398400458/)
+- GitHub: [@AkiraSo7t](https://github.com/AkiraSo7t)
