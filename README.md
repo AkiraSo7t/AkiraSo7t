@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/midnightshady/midnightshady/main/assets/ascihand-removebg-preview.png">
+<img src="https://raw.githubusercontent.com/midnightshady/midnightshady/main/assets/ascihand-removebg-preview.png" width="100%" alt="Arte ASCII">
 
 # Olá! Eu sou o Kaisson 👋
 
@@ -17,11 +17,9 @@
 
 ---
 
-<table>
-<tr>
-<td width="55%" valign="top">
+<h2 align="center">🚀 Sobre mim</h2>
 
-### 🚀 Sobre mim
+<img align="right" src="https://raw.githubusercontent.com/midnightshady/midnightshady/main/assets/astro-removebg-preview.png" width="220" alt="Astronauta">
 
 Sou desenvolvedor de sistemas júnior, formado em Desenvolvimento de Sistemas. Tenho interesse em desenvolvimento web, bancos de dados e na criação de soluções digitais para necessidades reais.
 
@@ -31,18 +29,7 @@ Sou desenvolvedor de sistemas júnior, formado em Desenvolvimento de Sistemas. T
 - **ClearCore** — skill em português para o Codex que orienta a reorganização gradual de aplicações web.
 - **Barbearia High Tick** — site desenvolvido com minha equipe de TCC para um cliente real.
 
-</td>
-<td width="45%" valign="top" align="center">
-
-<img src="https://github.com/midnightshady/midnightshady/raw/main/assets/astro-removebg-preview.png" width="230" alt="Ilustração de desenvolvimento">
-
-### 📊 Linguagens mais usadas
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkiraSo7t&layout=compact&theme=tokyonight&hide_border=true&title_color=58a6ff&langs_count=6" alt="Linguagens mais usadas no GitHub">
-
-</td>
-</tr>
-</table>
+<br clear="right">
 
 ---
 
@@ -66,14 +53,10 @@ Sou desenvolvedor de sistemas júnior, formado em Desenvolvimento de Sistemas. T
 
 <div align="center">
 
-### 📈 Atividade no GitHub
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AkiraSo7t&theme=tokyonight&utcOffset=-3" width="49%" alt="Horários de atividade no GitHub">
-
-<img src="https://github-readme-stats.vercel.app/api?username=AkiraSo7t&show_icons=true&theme=tokyonight&hide_border=true&title_color=58a6ff&rank_icon=github" width="49%" alt="Estatísticas do GitHub">
-
-<br><br>
+<img src="./mario.svg" width="100%" alt="Mario entre moedas, blocos e canos verdes no Reino dos Cogumelos">
 
 <img src="https://komarev.com/ghpvc/?username=AkiraSo7t&style=flat-square&color=007ACC" alt="Visualizações do perfil">
 
 </div>
+
+
