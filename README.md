@@ -1,8 +1,12 @@
 <div align="center">
 
-# Kaisson Lopes 👋
+<img src="https://github.com/midnightshady/midnightshady/raw/main/assets/ascihand-removebg-preview.png" width="100%" alt="Banner de apresentação">
 
-**Desenvolvedor de Sistemas Júnior | Desenvolvimento web | Banco de dados**
+# Olá! Eu sou o Kaisson 👋
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1100&color=58A6FF&center=true&vCenter=true&width=700&height=60&lines=Desenvolvedor+de+Sistemas;Criando+solu%C3%A7%C3%B5es+para+problemas+reais;JavaScript+%7C+Node.js+%7C+MongoDB" alt="Animação de texto: desenvolvedor de sistemas">
+
+**Desenvolvedor de Sistemas Júnior · Desenvolvimento web · Banco de dados**
 
 *Gosto de transformar ideias em aplicações úteis, bem organizadas e fáceis de usar.*
 
@@ -15,32 +19,26 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="55%" valign="top">
 
-### Sobre mim
+### 🚀 Sobre mim
 
-Sou desenvolvedor de sistemas júnior, formado em Desenvolvimento de Sistemas. Tenho interesse em criar sites e aplicações web, trabalhar com bancos de dados e desenvolver soluções para necessidades reais.
+Sou desenvolvedor de sistemas júnior, formado em Desenvolvimento de Sistemas. Tenho interesse em desenvolvimento web, bancos de dados e na criação de soluções digitais para necessidades reais.
 
-### Projetos em destaque
+### ✨ Projetos em destaque
 
 - **Entre Linhas** — plataforma para gestão de bibliotecas, com catálogo público e recursos para organizar acervos, empréstimos e reservas.
 - **ClearCore** — skill em português para o Codex que orienta a reorganização gradual de aplicações web.
 - **Barbearia High Tick** — site desenvolvido com minha equipe de TCC para um cliente real.
 
 </td>
-<td width="50%" valign="top">
+<td width="45%" valign="top" align="center">
 
-### Linguagens mais usadas
+<img src="https://github.com/midnightshady/midnightshady/raw/main/assets/astro-removebg-preview.png" width="230" alt="Ilustração de desenvolvimento">
 
-<div align="center">
-<a href="https://github.com/anuraghazra/github-readme-stats"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkiraSo7t&layout=compact&theme=github_dark&hide_border=true&title_color=58a6ff&langs_count=6" alt="Linguagens mais usadas no GitHub"></a>
-</div>
+### 📊 Linguagens mais usadas
 
-### Foco atual
-
-- Desenvolvimento de aplicações web
-- JavaScript e Node.js
-- Organização e clareza de código
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkiraSo7t&layout=compact&theme=tokyonight&hide_border=true&title_color=58a6ff&langs_count=6" alt="Linguagens mais usadas no GitHub">
 
 </td>
 </tr>
@@ -50,7 +48,7 @@ Sou desenvolvedor de sistemas júnior, formado em Desenvolvimento de Sistemas. T
 
 <div align="center">
 
-### Tecnologias e ferramentas
+### 💻 Tecnologias e ferramentas
 
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=222" alt="JavaScript">
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
@@ -61,6 +59,18 @@ Sou desenvolvedor de sistemas júnior, formado em Desenvolvimento de Sistemas. T
 <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL">
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code">
+
+</div>
+
+---
+
+<div align="center">
+
+### 📈 Atividade no GitHub
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=AkiraSo7t&theme=tokyo-night&hide_border=true" width="95%" alt="Gráfico de atividade no GitHub">
+
+<img src="https://github-readme-stats.vercel.app/api?username=AkiraSo7t&show_icons=true&theme=tokyonight&hide_border=true&title_color=58a6ff&rank_icon=github" width="65%" alt="Estatísticas do GitHub">
 
 <br><br>
 
