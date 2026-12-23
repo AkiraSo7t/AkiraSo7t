@@ -68,9 +68,9 @@ Sou desenvolvedor de sistemas júnior, formado em Desenvolvimento de Sistemas. T
 
 ### 📈 Atividade no GitHub
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AkiraSo7t&theme=tokyo-night&hide_border=true" width="95%" alt="Gráfico de atividade no GitHub">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AkiraSo7t&theme=tokyonight&utcOffset=-3" width="49%" alt="Horários de atividade no GitHub">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AkiraSo7t&show_icons=true&theme=tokyonight&hide_border=true&title_color=58a6ff&rank_icon=github" width="65%" alt="Estatísticas do GitHub">
+<img src="https://github-readme-stats.vercel.app/api?username=AkiraSo7t&show_icons=true&theme=tokyonight&hide_border=true&title_color=58a6ff&rank_icon=github" width="49%" alt="Estatísticas do GitHub">
 
 <br><br>
 
