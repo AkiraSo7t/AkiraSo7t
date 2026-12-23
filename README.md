@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://i.pinimg.com/736x/9e/b4/ac/9eb4acbf501633b2ab5aba8e14712386.jpg">
+<img src="https://raw.githubusercontent.com/midnightshady/midnightshady/main/assets/ascihand-removebg-preview.png">
 
 # Olá! Eu sou o Kaisson 👋
 
