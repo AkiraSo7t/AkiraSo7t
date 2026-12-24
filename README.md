@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.gif" width="100%" alt="Duas mãos apontam para o símbolo do GitHub sobre fundo preto">
+<img src="https://raw.githubusercontent.com/midnightshady/midnightshady/refs/heads/main/assets/ascihand-removebg-preview.png">
 
 # Olá! Eu sou o Kaisson 👋
 
