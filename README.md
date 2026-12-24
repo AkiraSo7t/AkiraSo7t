@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./polsia.gif" width="100%" alt="Mãos em ASCII se aproximando com pulsos de luz azul">
+<img src="./banner.gif" width="100%" alt="Duas mãos apontam para o símbolo do GitHub sobre fundo preto">
 
 # Olá! Eu sou o Kaisson 👋
 
